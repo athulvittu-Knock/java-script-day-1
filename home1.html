@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework 1</title>
+</head>
+<body>
+    <p id="rice"></p>
+    <p id="sugar"></p>
+    <p id="wheat"></p>
+    <p id="total_bill"></p>
+    <p id="updated_bill"></p>
+    <script>
+        var name1= "Rice", rice_price= 50, rice_qty= 2;
+        var name2= "Sugar", sugar_price = 40, sugar_qty = 3;
+        var name3= "Wheat", wheat_price= 30, wheat_qty= 4;
+        var rice_cost= rice_price*rice_qty;
+        
+        console.log("Rice Cost: ₹" + rice_cost);
+        var sugar_cost= sugar_price*sugar_qty;
+        
+        console.log("Sugar Cost: ₹"+ sugar_cost);
+        var wheat_cost= wheat_price*wheat_qty;
+        
+        console.log("Wheat Cost: ₹"+ wheat_cost);
+        var total_bill= rice_cost+sugar_cost+wheat_cost;    
+        
+        console.log("Total Bill: ₹"+ total_bill)
+        rice_qty= 4;
+        rice_cost=rice_price*rice_qty;
+        total_bill= rice_cost+sugar_cost+wheat_cost;   
+        
+        console.log("Updated Total Bill :- ₹"+ total_bill);
+    </script>
+</body>
+</html>
